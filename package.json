@@ -1,0 +1,20 @@
+{
+  "name": "job-portal-mern",
+  "version": "1.0.0",
+  "description": "A complete, production-ready job portal application with role-based access control for Job Seekers, Employers, and Admins.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm start --prefix client\"",
+    "server": "npm run dev --prefix server",
+    "client": "npm start --prefix client",
+    "seed:admin": "npm run seed:admin --prefix server",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
